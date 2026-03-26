@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: BTC
+    database: BTC
+    schema: BTC_SCHEMA
+    tables:
+      - name: BTC  # enabled
