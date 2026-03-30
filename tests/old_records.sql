@@ -1,0 +1,3 @@
+SELECT *
+FROM {{ref('stg_btc')}}
+WHERE BLOCK_TIMESTAMP < '2026-03-01'
